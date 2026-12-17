@@ -6,6 +6,7 @@
 #'@param x object
 #'@param ... passed arguments
 #'@export
+#'@keywords internal
 #'@return See methods.
 #'@family io
 #'@examples
@@ -45,7 +46,6 @@ io_table <- function(x, ...)UseMethod('io_table')
 #' @export
 #' @keywords internal
 #' @family io
-#' @family interface
 #' @return data.frame
 #' @examples
 #' example(io_table)
@@ -84,7 +84,7 @@ io_table.character <- function(
 #'
 #' @param x data.frame
 #' @param file passed to \code{\link{write.table}}
-#' @param ext = extension for metadata equivalent of x
+#' @param ext extension for metadata equivalent of x
 # @ 0.6.1, dropping coerce (passed to io_yamlet, which does not implement)
 # @param coerce logical; whether to coerce factor levels to guide; alternatively, a key for the levels
 #' @param meta passed as \code{con} to \code{\link{io_yamlet}}
@@ -94,7 +94,6 @@ io_table.character <- function(
 #' @export
 #' @keywords internal
 #' @family io
-#' @family interface
 #' @return invisible(file)
 #' @examples
 #' example(io_table)

@@ -9,7 +9,7 @@
 \arguments{
 \item{x}{decorated}
 
-\item{...}{unquoted names of columns to be converted}
+\item{...}{indicated columns, or name-value pairs passed to other methods}
 }
 \value{
 decorated
@@ -20,30 +20,14 @@ Briefly, a continuous variable with units (and a small set of existing values)
 is converted to a factor-ready variable.
 }
 \examples{
-library(magrittr)
-library(tablet)
-library(kableExtra)
-library(yamlet)
-x <- 
-  data.frame(DOSE = c(12, 1.2, 2.4, 6, 12, 1.2)) \%>\% 
-  decorate('DOSE: [ Dose, mg ]')
-x \%>\% 
-  as_categorical(DOSE) \%>\%
-  resolve \%>\% 
-  tablet \%>\% 
-  as_kable \%>\%
-  kable_classic
+example(as_categorical)
   
 }
 \seealso{
-Other decorated: 
-\code{\link{[.decorated}()},
-\code{\link{[<-.decorated}()},
-\code{\link{[[.decorated}()},
-\code{\link{[[<-.decorated}()},
+Other as_categorical: 
 \code{\link{as_categorical}()},
-\code{\link{merge.decorated}()},
-\code{\link{names<-.decorated}()}
+\code{\link{as_categorical.default}()},
+\code{\link{as_categorical.dvec}()}
 }
-\concept{decorated}
-\keyword{manip}
+\concept{as_categorical}
+\keyword{internal}
